@@ -1,0 +1,8 @@
+
+pdfplumber
+nltk
+scikit-learn
+pillow
+moviepy
+gTTS
+python-pptx
